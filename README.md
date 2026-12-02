@@ -384,12 +384,7 @@ Contributions are welcome! Please follow these steps:
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 👨‍💻 Author
 
-**Obaid Abdullah**
-- GitHub: [@ObaidAbdullah16](https://github.com/ObaidAbdullah16)
-- Portfolio: [obaidinfo.xyz](https://obaidinfo.xyz)
-- Pipeline: [pipeline.obaidinfo.xyz](https://pipeline.obaidinfo.xyz)
 
 ## 📚 Resources
 
